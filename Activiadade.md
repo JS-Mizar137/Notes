@@ -1,7 +1,6 @@
 ## Lista de pendientes
 
 - [ ] **Manuales de máquinas**
-- [x] **Curso de Glen**
 - [ ] **Pruebas de ETU**
   - Quedan pendientes más pruebas (en espera del cliente).
 - [x] **Inventario de maquinaria**
